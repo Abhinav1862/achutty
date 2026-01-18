@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Achutty ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Inter&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(to bottom,#fff0f5,#ffe4e1);
+  color:#5a2a2a;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+section{
+  min-height:100vh;
+  padding:100px 20px;
+  max-width:900px;
+  margin:auto;
+  position:relative;
+  z-index:1;
+}
+
+h2{
+  font-family:'Dancing Script',cursive;
+  font-size:3rem;
+  margin-bottom:40px;
+}
+
+button{
+  padding:16px 32px;
+  font-size:18px;
+  border-radius:30px;
+  border:none;
+  cursor:pointer;
+  margin:15px;
+}
+
+.primary{background:#ff5e78;color:white}
+.secondary{background:white;color:#ff5e78;border:2px solid #ff5e78}
+
+#hearts-bg{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+}
+
+.bg-heart{
+  position:absolute;
+  bottom:-20px;
+  font-size:18px;
+  animation:floatUp linear forwards;
+  opacity:.7;
+}
+
+@keyframes floatUp{
+  to{transform:translateY(-110vh);opacity:0}
+}
+
+.burst-heart{
+  position:fixed;
+  font-size:22px;
+  animation:burst 1.2s ease-out forwards;
+  pointer-events:none;
+  z-index:10;
+}
+
+@keyframes burst{
+  to{transform:translate(var(--x),var(--y)) scale(1.3);opacity:0}
+}
+
+.letter{
+  background:#ffffffcc;
+  border-radius:20px;
+  padding:40px;
+  box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.line{
+  opacity:0;
+  transform:translateY(20px);
+  transition:.8s;
+  margin-bottom:18px;
+}
+
+.line.show{opacity:1;transform:none}
+
+.photos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.photos img{
+  width:100%;
+  border-radius:20px;
+  box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+#letter-screen,#memories-screen,#love-screen{display:none}
+
+#love-screen{
+  background:linear-gradient(to bottom,#ffd6e8,#fff0f5);
+}
+
+.final-text{
+  font-family:'Dancing Script',cursive;
+  font-size:3.2rem;
+  margin-top:80px;
+}
+
+.sub{
+  font-size:1.2rem;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="hearts-bg"></div>
+
+<!-- Songs -->
+<audio id="song1" loop><source src="love-song.mpeg"></audio>
+<audio id="song2" loop><source src="memories-song.mpeg"></audio>
+<audio id="song3" loop><source src="soft-love.mpeg"></audio>
+
+<!-- 1 Valentine -->
+<section id="valentine-screen">
+<h2>Will you be my Valentine? 💖</h2>
+<button class="primary" id="yes">Yes ❤️</button>
+<button id="no">No 🙈</button>
+</section>
+
+<!-- 2 Letter -->
+<section id="letter-screen">
+<div class="letter">
+<h2>My Favourite Poem</h2>
+<p class="line">I will look straight into their eyes and say this is the man I love the most and the one who loves me more than himself. The one who taught me love can be beautiful and the one iam ready to fight with my family for to keep and which i know is worth fighting for. The one that will cry with the thought of me leaving. The one that will hold me tight when we are in a crowd. The one that loves me and not my body. The one that taught me the meaning of love. The one who is erasing all my traumas. The one who has the arms where I lie down and feel like i have done it thousands of times before. The one I can sleep beside on our dates without a glimpse of fear. The one that will carry me for hours even if his hands feel dead. The one that loves me for me. The one with whom I can be myself and changing even a bit feels like cheating. The one who always looks out for my safety even when iam in the safest place. The one I can never look at his eyes. The one that will destroy the world that hurts me, like a villain but will protect the place for me to stay like a hero. The one that God agreed with me for choosing and to keep. The one that will hug me tight when things get bad. The one that will call everyone he knows to check if I am okay when I don't pick up his call. The one that taught me I do get attached fast. The one that found and showed every emotion in me and those that I had concealed.  The one I know I sure will have a future with. The one that will bear all my mood swings. The one that will try all the ways to fix a problem instead of breaking up with me. The one I started to fall for without even me knowing since when.The one I proposed and asked to be my Husband and not my Boyfriend. The first person I gave a nickname to without knowing I was soon to be his Radha and that is my Kanna,</p>
+<h2>Do you remember this 💝</h2>
+<p class="line">I feel myself lost iñ words. 
+I feel numb. 
+I can't express how much I love u da muthew 💝💝 . 
+I am struggling to see u. 
+I miss u. 
+I love u . 
+I wanna see u.  
+I wanna hug u tight.  
+I wanna kiss u in ur forehead and lips and cheeks and everywhere. 
+I wanna be ur soul. 
+I wanna be ur damn hubby. 
+I wanna be your children's dad. 
+I wanna be urs forever. 
+I wanna be with u . 
+Please take me with u.  
+My Radhe. 
+My Achutty😘😘😘😘. </p>
+<p class="line"><strong>I choose you ❤️</strong></p>
+</div>
+<br>
+<button class="secondary" id="to-memories">See Our Memories 💕</button>
+</section>
+
+<!-- 3 Memories -->
+<section id="memories-screen">
+<h2>Our Memories 📸</h2>
+<div class="photos" id="photos">
+<img src="photo1.JPEG">
+<img src="photo2.JPEG">
+<img src="photo3.JPEG">
+<img src="photo4.JPEG">
+<img src="photo5.JPEG">
+<img src="photo6.JPEG">
+</div>
+<br>
+<button class="primary" id="to-love">Click Here ❤️💖</button>
+</section>
+
+<!-- 4 Final Love -->
+<section id="love-screen">
+<h2 class="final-text">I Love You ❤️💖</h2>
+<p class="sub">More than words can ever say.</p>
+<p class="sub">Today, tomorrow, always.</p>
+<p class="sub">Forever I Love You💝💌.</p>
+</section>
+
+<script>
+/* Floating hearts */
+const bg=document.getElementById("hearts-bg");
+setInterval(()=>{
+  const h=document.createElement("div");
+  h.className="bg-heart";
+  h.innerText="❤️";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=Math.random()*4+6+"s";
+  bg.appendChild(h);
+  setTimeout(()=>h.remove(),9000);
+},700);
+
+/* Explosion */
+function explode(x,y){
+  for(let i=0;i<40;i++){
+    const h=document.createElement("div");
+    h.className="burst-heart";
+    h.innerText="❤️";
+    h.style.left=x+"px";
+    h.style.top=y+"px";
+    h.style.setProperty("--x",(Math.random()*300-150)+"px");
+    h.style.setProperty("--y",(Math.random()*300-150)+"px");
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),1200);
+  }
+}
+
+/* Shuffle photos */
+function shufflePhotos(){
+  const container=document.getElementById("photos");
+  const imgs=[...container.children];
+  imgs.sort(()=>Math.random()-0.5);
+  imgs.forEach(img=>container.appendChild(img));
+}
+
+const yes=document.getElementById("yes");
+const no=document.getElementById("no");
+
+const v=document.getElementById("valentine-screen");
+const l=document.getElementById("letter-screen");
+const m=document.getElementById("memories-screen");
+const f=document.getElementById("love-screen");
+
+const s1=document.getElementById("song1");
+const s2=document.getElementById("song2");
+const s3=document.getElementById("song3");
+
+yes.onclick=e=>{
+  explode(e.clientX,e.clientY);
+  s1.play();
+  setTimeout(()=>{v.style.display="none";l.style.display="block";reveal()},1200);
+};
+
+no.onmouseover=()=>{no.style.position="absolute";no.style.left=Math.random()*80+"%";no.style.top=Math.random()*80+"%"};
+
+document.getElementById("to-memories").onclick=()=>{
+  shufflePhotos();        // 🔀 RANDOMIZE HERE
+  s1.pause(); s2.play();
+  l.style.display="none"; m.style.display="block";
+};
+
+document.getElementById("to-love").onclick=()=>{
+  s2.pause(); s3.play();
+  m.style.display="none"; f.style.display="block";
+};
+
+const lines=document.querySelectorAll(".line");
+function reveal(){
+  lines.forEach(l=>{
+    if(l.getBoundingClientRect().top<window.innerHeight*.85) l.classList.add("show");
+  });
+}
+window.addEventListener("scroll",reveal);
+</script>
+
+</body>
+</html>
